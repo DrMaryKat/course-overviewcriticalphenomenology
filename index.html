@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Critical Phenomenology EDL 599 | Course Overview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-purple: #4a1c6b;
+            --royal-purple: #6b2d8b;
+            --soft-purple: #8b5aa8;
+            --gold: #c9a227;
+            --light-gold: #e6c85a;
+            --cream: #faf8f5;
+            --warm-white: #fffef9;
+            --text-dark: #2d2438;
+            --text-muted: #5a4d66;
+            --border-light: rgba(74, 28, 107, 0.12);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Source Serif 4', 'Times New Roman', Georgia, serif;
+            font-size: 17px;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: linear-gradient(180deg, var(--cream) 0%, var(--warm-white) 100%);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+
+        /* Skip Link for Accessibility */
+        .skip-link {
+            position: absolute;
+            top: -50px;
+            left: 0;
+            background: var(--deep-purple);
+            color: white;
+            padding: 12px 24px;
+            z-index: 1000;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 0 0 8px 0;
+            transition: top 0.3s ease;
+        }
+
+        .skip-link:focus {
+            top: 0;
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--deep-purple) 0%, var(--royal-purple) 100%);
+            color: white;
+            padding: 3rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .university-name {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--light-gold);
+            margin-bottom: 0.5rem;
+            font-weight: 400;
+        }
+
+        .course-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 700;
+            margin: 0.5rem 0;
+            line-height: 1.2;
+        }
+
+        .course-subtitle {
+            font-size: 1.15rem;
+            font-style: italic;
+            opacity: 0.9;
+            margin-top: 0.75rem;
+        }
+
+        .course-code {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--deep-purple);
+            padding: 0.4rem 1rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-top: 1.5rem;
+            border-radius: 4px;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2.5rem 2rem 4rem;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 20px rgba(74, 28, 107, 0.06);
+            border: 1px solid var(--border-light);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.5rem;
+            color: var(--deep-purple);
+            margin: 0 0 1.25rem 0;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid var(--gold);
+            display: inline-block;
+        }
+
+        h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.15rem;
+            color: var(--royal-purple);
+            margin: 1.5rem 0 0.75rem 0;
+        }
+
+        p {
+            margin: 0 0 1rem 0;
+        }
+
+        /* Info Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.25rem;
+            margin-top: 1.5rem;
+        }
+
+        .info-item {
+            background: var(--cream);
+            padding: 1.25rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--gold);
+        }
+
+        .info-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-bottom: 0.35rem;
+        }
+
+        .info-value {
+            font-weight: 600;
+            color: var(--deep-purple);
+            font-size: 1.05rem;
+        }
+
+        /* Objectives List */
+        .objectives-list {
+            list-style: none;
+            padding: 0;
+            margin: 1.25rem 0 0 0;
+            counter-reset: objective;
+        }
+
+        .objectives-list li {
+            counter-increment: objective;
+            padding: 1rem 1rem 1rem 3.5rem;
+            margin-bottom: 0.75rem;
+            background: var(--cream);
+            border-radius: 8px;
+            position: relative;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .objectives-list li:hover {
+            transform: translateX(4px);
+            box-shadow: 0 4px 12px rgba(74, 28, 107, 0.1);
+        }
+
+        .objectives-list li::before {
+            content: counter(objective);
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, var(--deep-purple), var(--royal-purple));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* Schedule Table */
+        .schedule-wrapper {
+            overflow-x: auto;
+            margin-top: 1.25rem;
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+
+        .schedule-table th {
+            background: var(--deep-purple);
+            color: white;
+            padding: 1rem;
+            text-align: left;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 600;
+        }
+
+        .schedule-table th:first-child {
+            border-radius: 8px 0 0 0;
+        }
+
+        .schedule-table th:last-child {
+            border-radius: 0 8px 0 0;
+        }
+
+        .schedule-table td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-light);
+            vertical-align: top;
+        }
+
+        .schedule-table tr:nth-child(even) {
+            background: var(--cream);
+        }
+
+        .schedule-table tr:hover {
+            background: rgba(201, 162, 39, 0.1);
+        }
+
+        .week-num {
+            font-weight: 600;
+            color: var(--deep-purple);
+            white-space: nowrap;
+        }
+
+        .topic-name {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .readings {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* Requirements */
+        .requirements-grid {
+            display: grid;
+            gap: 1rem;
+            margin-top: 1.25rem;
+        }
+
+        .requirement-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--cream);
+            border-radius: 8px;
+        }
+
+        .requirement-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--gold), var(--light-gold));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1.25rem;
+        }
+
+        .requirement-content h4 {
+            margin: 0 0 0.25rem 0;
+            font-family: 'Playfair Display', Georgia, serif;
+            color: var(--deep-purple);
+            font-size: 1.05rem;
+        }
+
+        .requirement-content p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        /* Grading */
+        .grading-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1.25rem;
+        }
+
+        .grading-table th,
+        .grading-table td {
+            padding: 0.85rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .grading-table th {
+            background: var(--cream);
+            font-weight: 600;
+            color: var(--deep-purple);
+        }
+
+        .grading-table .percentage {
+            font-weight: 600;
+            color: var(--royal-purple);
+        }
+
+        /* Required Text */
+        .textbook {
+            background: linear-gradient(135deg, var(--cream) 0%, rgba(201, 162, 39, 0.1) 100%);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--gold);
+            margin-top: 1.25rem;
+        }
+
+        .textbook-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-style: italic;
+            font-size: 1.1rem;
+            color: var(--deep-purple);
+            margin-bottom: 0.5rem;
+        }
+
+        .textbook-authors {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .textbook-isbn {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+        }
+
+        /* Instructor Card */
+        .instructor-card {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            background: var(--cream);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 1.25rem;
+        }
+
+        .instructor-avatar {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--deep-purple), var(--royal-purple));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.75rem;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .instructor-info h3 {
+            margin: 0 0 0.5rem 0;
+            font-family: 'Playfair Display', Georgia, serif;
+            color: var(--deep-purple);
+        }
+
+        .instructor-info p {
+            margin: 0.25rem 0;
+            font-size: 0.95rem;
+        }
+
+        .instructor-info a {
+            color: var(--royal-purple);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .instructor-info a:hover {
+            color: var(--gold);
+            text-decoration: underline;
+        }
+
+        /* Confirmation Section */
+        .confirmation-section {
+            background: linear-gradient(135deg, var(--deep-purple) 0%, var(--royal-purple) 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            margin-top: 2rem;
+        }
+
+        .confirmation-section h2 {
+            color: white;
+            border-bottom-color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .confirmation-section p {
+            opacity: 0.95;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .confirm-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: var(--gold);
+            color: var(--deep-purple);
+            border: none;
+            padding: 1rem 2.5rem;
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .confirm-btn:hover:not(:disabled) {
+            background: var(--light-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .confirm-btn:focus {
+            outline: 3px solid white;
+            outline-offset: 3px;
+        }
+
+        .confirm-btn:disabled {
+            cursor: default;
+        }
+
+        .confirm-btn svg {
+            width: 24px;
+            height: 24px;
+            transition: transform 0.3s ease;
+        }
+
+        .confirm-btn.confirmed {
+            background: #2d8b4e;
+            color: white;
+        }
+
+        .confirm-btn.confirmed svg {
+            animation: checkmark 0.4s ease-out;
+        }
+
+        @keyframes checkmark {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .confirmation-message {
+            margin-top: 1.5rem;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            display: none;
+        }
+
+        .confirmation-message.show {
+            display: block;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .timestamp {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 0.25rem 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                padding: 2rem 1.25rem;
+            }
+
+            main {
+                padding: 1.5rem 1rem 3rem;
+            }
+
+            section {
+                padding: 1.5rem;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .instructor-card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .schedule-table {
+                font-size: 0.85rem;
+            }
+
+            .schedule-table th,
+            .schedule-table td {
+                padding: 0.75rem 0.5rem;
+            }
+
+            .objectives-list li {
+                padding-left: 3rem;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            header {
+                background: var(--deep-purple) !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .confirmation-section {
+                display: none;
+            }
+
+            section {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <div class="header-content">
+            <p class="university-name">Southern Connecticut State University</p>
+            <h1 class="course-title">Critical Phenomenology</h1>
+            <p class="course-subtitle">Independent Study for Doctoral Candidates</p>
+            <span class="course-code">EDL 599 · Spring 2026</span>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Course Description -->
+        <section aria-labelledby="description-heading">
+            <h2 id="description-heading">Course Description</h2>
+            <p>This eight-week asynchronous independent study course provides doctoral candidates with a rigorous introduction to critical phenomenological approaches that extend classical phenomenology to examine power structures, embodied experience, and social justice in educational contexts.</p>
+            <p>Critical phenomenology emerges at the intersection of classical phenomenological inquiry, rooted in the works of Husserl and Heidegger, and critical theories that foreground questions of power, marginalization, and structural inequity. As a methodological framework, it offers powerful tools for examining lived experience while attending to the social, political, and historical conditions that shape that experience.</p>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Format</div>
+                    <div class="info-value">Asynchronous Independent Study</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Duration</div>
+                    <div class="info-value">8 Weeks</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Credit Hours</div>
+                    <div class="info-value">1.5</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Prerequisites</div>
+                    <div class="info-value">Admission to Doctoral Program</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Objectives -->
+        <section aria-labelledby="objectives-heading">
+            <h2 id="objectives-heading">Learning Objectives</h2>
+            <p>Upon successful completion of this course, you will be able to:</p>
+            <ol class="objectives-list">
+                <li>Articulate the foundational concepts of classical phenomenology and their evolution into critical phenomenology</li>
+                <li>Analyze the contributions of key critical phenomenologists including Sara Ahmed, Frantz Fanon, Simone de Beauvoir, and Iris Marion Young</li>
+                <li>Apply critical phenomenological methods to examine educational phenomena and leadership practices</li>
+                <li>Evaluate the intersections of embodiment, power, and lived experience in educational settings</li>
+                <li>Develop a critical phenomenological framework suitable for dissertation research</li>
+                <li>Critique and synthesize theoretical positions across diverse critical phenomenological traditions</li>
+            </ol>
+        </section>
+
+        <!-- Required Text -->
+        <section aria-labelledby="text-heading">
+            <h2 id="text-heading">Required Text</h2>
+            <div class="textbook">
+                <p class="textbook-title">50 Concepts for a Critical Phenomenology</p>
+                <p class="textbook-authors">Weiss, G., Murphy, A. V., &amp; Salamon, G. (Eds.). (2020). Northwestern University Press.</p>
+                <p class="textbook-isbn">ISBN: 978-0810141148</p>
+            </div>
+        </section>
+
+        <!-- Course Schedule -->
+        <section aria-labelledby="schedule-heading">
+            <h2 id="schedule-heading">Course Schedule</h2>
+            <div class="schedule-wrapper">
+                <table class="schedule-table" role="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Week</th>
+                            <th scope="col">Topic</th>
+                            <th scope="col">Readings</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="week-num">Week 1</td>
+                            <td class="topic-name">Foundations: From Classical to Critical Phenomenology</td>
+                            <td class="readings">Introduction (xi-xiv); Critical Phenomenology (11-16); Phenomenological Reduction (267-273)</td>
+                        </tr>
+                        <tr>
+                            <td class="week-num">Week 2</td>
+                            <td class="topic-name">Embodiment and Situated Knowledge</td>
+                            <td class="readings">Body (49-55); Intercorporeality (185-191); Body Schema and Body Image (56-62)</td>
+                        </tr>
+                        <tr>
+                            <td class="week-num">Week 3</td>
+                            <td class="topic-name">Race, Racism, and Racialized Experience</td>
+                            <td class="readings">Racist Habits (293-299); Critical Phenomenology (11-16, re-read); Atmosphere (37-42)</td>
+                        </tr>
+                        <tr>
+                            <td class="week-num">Week 4</td>
+                            <td class="topic-name">Gender, Sexuality, and Feminist Phenomenology</td>
+                            <td class="readings">Sex and Gender (311-317); Phenomenology (261-266); Orientation (249-255)</td>
+                        </tr>
+                        <tr>
+                            <td class="week-num">Week 5</td>
+                            <td class="topic-name">Space, Place, and Belonging</td>
+                            <td class="readings">Home (173-179); Space (323-328); World (375-380)</td>
+                        </tr>
+                        <tr>
+                            <td class="week-num">Week 6</td>
+                            <td class="topic-name">Time, History, and Collective Memory</td>
+                            <td class="readings">Time (351-357); Horizon (179-185); Habit (143-149)</td>
+                        </tr>
+                        <tr>
+                            <td class="week-num">Week 7</td>
+                            <td class="topic-name">Critical Phenomenological Methods</td>
+                            <td class="readings">Phenomenological Reduction (267-273, re-read); Phenomenology (261-266, re-read); Description (91-97)</td>
+                        </tr>
+                        <tr>
+                            <td class="week-num">Week 8</td>
+                            <td class="topic-name">Synthesis: Developing Your Critical Phenomenological Framework</td>
+                            <td class="readings">Review selected chapters relevant to your dissertation research</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Course Requirements -->
+        <section aria-labelledby="requirements-heading">
+            <h2 id="requirements-heading">Course Requirements</h2>
+            <div class="requirements-grid">
+                <div class="requirement-item">
+                    <div class="requirement-icon">📚</div>
+                    <div class="requirement-content">
+                        <h4>Weekly Readings</h4>
+                        <p>Complete all assigned readings before your weekly meeting</p>
+                    </div>
+                </div>
+                <div class="requirement-item">
+                    <div class="requirement-icon">✍️</div>
+                    <div class="requirement-content">
+                        <h4>Weekly Reflections</h4>
+                        <p>Submit written reflections (500-750 words) on course concepts</p>
+                    </div>
+                </div>
+                <div class="requirement-item">
+                    <div class="requirement-icon">💻</div>
+                    <div class="requirement-content">
+                        <h4>Interactive Exercises</h4>
+                        <p>Complete all worksheets and interactive exercises in the online course modules</p>
+                    </div>
+                </div>
+                <div class="requirement-item">
+                    <div class="requirement-icon">📓</div>
+                    <div class="requirement-content">
+                        <h4>Phenomenological Journal</h4>
+                        <p>Maintain a research journal throughout the course documenting observations and developing ideas</p>
+                    </div>
+                </div>
+                <div class="requirement-item">
+                    <div class="requirement-icon">📝</div>
+                    <div class="requirement-content">
+                        <h4>Final Synthesis Paper</h4>
+                        <p>Submit a 4,000-5,000 word paper developing your critical phenomenological framework for dissertation research</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grading -->
+        <section aria-labelledby="grading-heading">
+            <h2 id="grading-heading">Evaluation &amp; Grading</h2>
+            <table class="grading-table" role="table">
+                <thead>
+                    <tr>
+                        <th scope="col">Assignment</th>
+                        <th scope="col">Points</th>
+                        <th scope="col">Percentage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Weekly Reflections (8 × 25 points each)</td>
+                        <td>200</td>
+                        <td class="percentage">20%</td>
+                    </tr>
+                    <tr>
+                        <td>Interactive Exercises &amp; Worksheets</td>
+                        <td>200</td>
+                        <td class="percentage">20%</td>
+                    </tr>
+                    <tr>
+                        <td>Phenomenological Research Journal</td>
+                        <td>200</td>
+                        <td class="percentage">20%</td>
+                    </tr>
+                    <tr>
+                        <td>Final Synthesis Paper</td>
+                        <td>400</td>
+                        <td class="percentage">40%</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Total</th>
+                        <td><strong>1000</strong></td>
+                        <td class="percentage"><strong>100%</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 1rem; font-size: 0.95rem; color: var(--text-muted);"><em>Note: A grade below C is considered below average for doctoral-level courses.</em></p>
+        </section>
+
+        <!-- Instructor Information -->
+        <section aria-labelledby="instructor-heading">
+            <h2 id="instructor-heading">Your Instructor</h2>
+            <div class="instructor-card">
+                <div class="instructor-avatar" aria-hidden="true">MB</div>
+                <div class="instructor-info">
+                    <h3>Dr. Mary K. Boudreaux, EdD</h3>
+                    <p>Department of Educational Leadership and Policy Studies</p>
+                    <p>Email: <a href="mailto:boudreauxm1@southernct.edu">boudreauxm1@southernct.edu</a></p>
+                    <p>Office Hours: By Appointment</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Confirmation -->
+        <section class="confirmation-section" aria-labelledby="confirmation-heading">
+            <h2 id="confirmation-heading">Confirm Your Review</h2>
+            <p>By clicking the button below, you confirm that you have read and reviewed this course overview and understand the expectations, requirements, and grading criteria for EDL 599: Critical Phenomenology.</p>
+            
+            <button type="button" class="confirm-btn" id="confirmBtn" aria-describedby="confirm-desc">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" id="btnIcon">
+                    <path d="M5 12l5 5L20 7"/>
+                </svg>
+                <span id="btnText">I Have Read &amp; Reviewed This Overview</span>
+            </button>
+            <p id="confirm-desc" class="visually-hidden">Click to confirm you have reviewed the course overview</p>
+
+            <div class="confirmation-message" id="confirmMessage" role="status" aria-live="polite">
+                <p><strong>Thank you!</strong> Your confirmation has been recorded.</p>
+                <p class="timestamp" id="timestamp"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Southern Connecticut State University · Department of Educational Leadership and Policy Studies</p>
+        <p>Spring 2026 · This syllabus is subject to change at the instructor's discretion with advance notice.</p>
+    </footer>
+
+    <script>
+        // Confirmation Button Functionality
+        const confirmBtn = document.getElementById('confirmBtn');
+        const btnText = document.getElementById('btnText');
+        const btnIcon = document.getElementById('btnIcon');
+        const confirmMessage = document.getElementById('confirmMessage');
+        const timestamp = document.getElementById('timestamp');
+
+        confirmBtn.addEventListener('click', function() {
+            if (this.classList.contains('confirmed')) return;
+
+            // Update button state
+            this.classList.add('confirmed');
+            btnText.textContent = 'Confirmed!';
+            
+            // Update icon to checkmark with circle
+            btnIcon.innerHTML = '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/>';
+
+            // Show confirmation message with timestamp
+            const now = new Date();
+            const options = { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric',
+                hour: 'numeric',
+                minute: '2-digit',
+                hour12: true
+            };
+            timestamp.textContent = 'Confirmed on ' + now.toLocaleDateString('en-US', options);
+            confirmMessage.classList.add('show');
+
+            // Disable further clicks
+            this.disabled = true;
+
+            // Store confirmation in localStorage (if available)
+            try {
+                localStorage.setItem('edl599_overview_confirmed', JSON.stringify({
+                    confirmed: true,
+                    timestamp: now.toISOString()
+                }));
+            } catch (e) {
+                // localStorage not available, continue silently
+            }
+        });
+
+        // Check for existing confirmation on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            try {
+                const stored = localStorage.getItem('edl599_overview_confirmed');
+                if (stored) {
+                    const data = JSON.parse(stored);
+                    if (data.confirmed) {
+                        confirmBtn.classList.add('confirmed');
+                        btnText.textContent = 'Confirmed!';
+                        btnIcon.innerHTML = '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/>';
+                        
+                        const confirmDate = new Date(data.timestamp);
+                        const options = { 
+                            weekday: 'long', 
+                            year: 'numeric', 
+                            month: 'long', 
+                            day: 'numeric',
+                            hour: 'numeric',
+                            minute: '2-digit',
+                            hour12: true
+                        };
+                        timestamp.textContent = 'Confirmed on ' + confirmDate.toLocaleDateString('en-US', options);
+                        confirmMessage.classList.add('show');
+                        confirmBtn.disabled = true;
+                    }
+                }
+            } catch (e) {
+                // localStorage not available or parse error, continue silently
+            }
+        });
+    </script>
+
+    <!-- Visually hidden class for screen readers -->
+    <style>
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</body>
+</html>
